@@ -1,9 +1,9 @@
 # PD1 darba vide
 
-Autors: **Vārds Uzvārds**
+Autors: **Diāna Eberliņa**
 
 ## Palaišana
-python kods/sveiciens.py
+python pd1/kods/sveiciens.py
 
 ## Ergonomika
 - Monitors atrodas acu līmenī.
